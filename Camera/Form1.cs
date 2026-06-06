@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Windows.Forms;
 using OpenTK.Graphics.OpenGL;
 using OpenTK.Windowing.Common;
-using OpenTK.WinForms;
+using OpenTK.GLControl;
 
 namespace Camera
 {

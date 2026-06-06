@@ -1,4 +1,4 @@
-using OpenTK.WinForms;
+using OpenTK.GLControl;
 
 namespace Camera
 {
